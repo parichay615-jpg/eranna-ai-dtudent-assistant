@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+eranna_v2.db
