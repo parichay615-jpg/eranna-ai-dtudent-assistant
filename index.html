@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Eranna AI Student Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial;
+      background: #eef7f0;
+      text-align: center;
+      padding: 30px;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+    button {
+      background: #146c43;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Eranna AI 🎓</h1>
+    <h3>Your Personal Study Assistant</h3>
+    <p>Learn, practise and prepare for exams.</p>
+
+    <input id="topic" placeholder="Enter your topic">
+    <br><br>
+    <button onclick="study()">Start Learning</button>
+
+    <p id="answer"></p>
+  </div>
+
+  <script>
+    function study() {
+      let topic = document.getElementById("topic").value;
+      if (!topic.trim()) {
+        document.getElementById("answer").innerText =
+          "Please enter a topic.";
+        return;
+      }
+      document.getElementById("answer").innerText =
+        "Your study topic is: " + topic +
+        ". Start by learning its definition, key points and examples.";
+    }
+  </script>
+</body>
+</html>
